@@ -1,0 +1,12 @@
+{
+    "targets": ["Gemini Hùng Huỳnh", "Đồng Ánh Quỳnh"],
+    "categories": [
+        "THE NEXT FASHION INFLUENCER"
+    ],
+    "interval": 30,
+    "google_sheet": {
+        "enabled": true,
+        "sheet_id": "1cpfCeWNUzFmDYBpKN5FiI4r-SryjRfJn3b6p7fnO5Ts",
+        "service_account_file": "service_account.json"
+    }
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+crawler_state.json
+service_account.json
+*.log
+.DS_Store
+.vscode
